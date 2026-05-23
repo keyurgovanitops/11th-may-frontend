@@ -1,0 +1,17 @@
+.div1 {
+    height: 200px;
+    width: 200px;
+    padding: 40px;
+    border: 122px solid yellow;
+    background-color: red;
+    box-sizing: content-box;
+}
+
+.div2 {
+    box-sizing: border-box;
+    height: 200px;
+    width: 200px;
+    padding: 40px;
+    border: 122px solid blue;
+    background-color: green;
+}

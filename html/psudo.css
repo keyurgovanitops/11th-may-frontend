@@ -1,0 +1,45 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+div {
+    height: 200px;
+    width: 200px;
+    border: 2px solid red;
+}
+
+/* /* display: none;  DOM remove
+     visibility: hidden; space remains but element hidden
+     opacity: 0; space remains but element hidden click will work
+
+     */
+
+div:hover {
+    background-color: red;
+}
+
+div:active {
+    background-color: yellow;
+}
+
+div:focus {
+    background-color: green;
+}
+
+li {
+    list-style-type: none;
+}
+
+li::after {
+    content: '😂';
+}
+
+p::first-line {
+    color: red;
+}
+
+p::selection {
+    background-color: yellow;
+    color: black;
+}

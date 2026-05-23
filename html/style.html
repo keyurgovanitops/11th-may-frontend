@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<style>
+    body {
+        background-color: red;
+    }
+    /* order  : no specifity
+        specificity :  inline | internal | external
+         class id, tag :- id | class | tag
+         Inherit
+
+         px - Unit
+         % - relative
+    */
+</style>
+<body style="background-color: pink; border: 2px solid red;">
+    <div class="div">
+        this is data.
+    </div>
+    <span id="span" class="span" >
+        this is inline-data.
+    </span>
+    <div class="div">
+        this is data.
+    </div>
+</body>
+</html>
